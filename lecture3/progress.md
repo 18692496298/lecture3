@@ -1,7 +1,7 @@
 # 进度报告3（第5周·Dart语言基础二：面向对象与集合）
 
 > 作者：姚文婷 · 课程：移动应用软件开发实践 · 2026 秋
-> 仓库：本文件位于仓库 `lecture3/progress.md`，代码位于 `dart_oo/`
+> 仓库：https://github.com/18692496298/lecture3 （本报告位于 `lecture3/progress.md`，代码位于仓库根目录）
 
 ## 一、任务理解
 
@@ -25,9 +25,9 @@
 ## 三、过程记录（时间线）
 
 1. `dart create dart_oo --template console` 创建项目，`git init` 初始化仓库；
-2. **步骤一（建模）**：编写 `lib/student.dart`（封装字段、校验 setter、fromJson/absent 命名构造）与 `lib/gradebook.dart`（增删查），改写 `bin/dart_oo.dart` 演示，`dart analyze` 零问题、`dart run` 输出正确、冒烟测试 2 个通过 → 提交 `4c0eb38 建模：添加Student与GradeBook类`；
-3. **步骤二（统计功能）**：GradeBook 追加 8 个集合统计方法，手算核对每个输出 → 提交 `98f12dc 统计功能：average/maxBy/countPassed/groupByGrade等集合方法`；
-4. **步骤三（mixin 与测试）**：新建 `lib/logger.dart` mixin，GradeBook 改为 `class GradeBook with Logger`，add/remove 内调用 `log()`；重写 `test/dart_oo_test.dart` 为 3 组共 6 个用例 → `dart test` 全绿 → 提交 `07f9348 mixin与测试：Logger混入GradeBook，test覆盖正常与异常路径`；
+2. **步骤一（建模）**：编写 `lib/student.dart`（封装字段、校验 setter、fromJson/absent 命名构造）与 `lib/gradebook.dart`（增删查），改写 `bin/dart_oo.dart` 演示，`dart analyze` 零问题、`dart run` 输出正确、冒烟测试 2 个通过 → 提交 `c06becc feat: 建模：Student 类（封装、命名构造、校验 setter）`；
+3. **步骤二（统计功能）**：GradeBook 追加 8 个集合统计方法，手算核对每个输出 → 提交 `584e994 feat: 统计功能：average/maxBy/countPassed/groupByGrade 等集合链方法`；
+4. **步骤三（mixin 与测试）**：新建 `lib/logger.dart` mixin，GradeBook 改为 `class GradeBook with Logger`，add/remove 内调用 `log()`；重写 `test/dart_oo_test.dart` 为 3 组共 6 个用例 → `dart test` 全绿 → 提交 `6f993cf feat: mixin 与测试：Logger 混入 GradeBook，test 覆盖正常与异常路径`；
 5. 撰写本进度报告并存入 `lecture3/progress.md`。
 
 ## 四、关键代码（逐行解释）
@@ -102,7 +102,7 @@ class GradeBook with Logger {          // with 混入，不占用继承位
 | `dart analyze` | No issues found! | 控制台输出 |
 | `dart run` 统计输出正确 | 通过（手算核对：总分 313.5÷5=62.70，中位数 75.5，及格 3/5=60%，分组 优秀1/良好1/中等1/不及格2） | 运行输出见第八节 |
 | `dart test` 全绿 | 00:00 +6: All tests passed!（6 个用例：正常 2 + 异常 3 组 + mixin 1） | 测试输出见第八节 |
-| 三次提交说明清晰 | 4c0eb38 建模 → 98f12dc 统计功能 → 07f9348 mixin与测试 | git log 见第八节 |
+| 三次提交说明清晰 | c06becc 建模 → 584e994 统计功能 → 6f993cf mixin与测试 | git log 见第八节 |
 
 ## 六、问题与调试（真实记录）
 
@@ -157,9 +157,9 @@ class GradeBook with Logger {          // with 混入，不占用继承位
 **Git 三次提交记录：**
 
 ```
-07f9348 mixin与测试：Logger混入GradeBook，test覆盖正常与异常路径
-98f12dc 统计功能：average/maxBy/countPassed/groupByGrade等集合方法
-4c0eb38 建模：添加Student与GradeBook类
+6f993cf feat: mixin 与测试：Logger 混入 GradeBook，test 覆盖正常与异常路径
+584e994 feat: 统计功能：average/maxBy/countPassed/groupByGrade 等集合链方法
+c06becc feat: 建模：Student 类（封装、命名构造、校验 setter）
 ```
 
 ## 九、自评（对照 5 项自主实践）
